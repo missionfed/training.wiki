@@ -1,3 +1,7 @@
+#NEW
+* Pluralsight Topics Excel sheet is ready for suggestions.
+        * 
+
 ## UI
 * Bootstrap - CSS and JS components used to build UI's
 	* [(Pluralsight) Scott Allen - Introduction to Bootstrap](https://app.pluralsight.com/library/courses/bootstrap-introduction/table-of-contents)
