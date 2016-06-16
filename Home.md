@@ -1,3 +1,7 @@
+## New
+* The Pluralsight excel sheet is ready for suggestions, comments and reviews. 
+	* [Pluralsight Topics](http://noccoresharept/sites/CPADSP/CPAD%20Documents/Forms/AllItems.aspx?RootFolder=%2Fsites%2FCPADSP%2FCPAD%20Documents%2FPluralsight&FolderCTID=0x012000725BCBFA4549D2498B6B8D1D03238CDC&View={56D1E99D-2F4A-43F9-B28C-A5EFBCBDD567}&InitialTabId=Ribbon%2EDocument&VisibilityContext=WSSTabPersistence)
+
 ## UI
 * Bootstrap - CSS and JS components used to build UI's
 	* [(Pluralsight) Scott Allen - Introduction to Bootstrap](https://app.pluralsight.com/library/courses/bootstrap-introduction/table-of-contents)
